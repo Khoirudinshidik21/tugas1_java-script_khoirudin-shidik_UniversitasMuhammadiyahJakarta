@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kalkulator</title>
+</head>
+<body>
+     
+    <script>
+
+        
+         let panjang = 10;
+         let lebar = 5;
+         let sisi = 7;
+         let alas = 8;
+         let tinggi = 6;
+
+        //  rumus 
+
+         const LuasPersegiPanjang =(panjang * lebar); //menggunakan const karena rumus sifatnya tetap
+         const LuasBujurSangkar =(sisi * sisi); //menggunakan const karena rumus sifatnya tetap
+         const LuasSegitiga =(0.5 * alas * tinggi); //menggunakan const karena rumus sifatnya tetap
+
+        //  cetak
+          document.write("<h2>Hasil Perhitungan:</h2>");
+          document.write("<p>Luas Persegi Panjang (" + panjang + " x " + lebar + ") = <b>" + LuasPersegiPanjang + "</b></p>");
+          document.write("<p>Luas Bujur Sangkar (sisi " + sisi + ") = <b>" + LuasPersegiPanjang + "</b></p>");
+          document.write("<p>Luas Segitiga (alas " + alas + ", tinggi " + tinggi + ") = <b>" + LuasSegitiga + "</b></p>");
+  </script>
+
+
+    </script>
+    
+</body>
+</html>
